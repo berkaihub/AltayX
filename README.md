@@ -1,6 +1,6 @@
 # AltayX
 
-A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets and more, running on top of your normal Windows.
+**Upgrade your Windows 11 desktop.** AltayX brings a new design, more functions and more productivity: dock, menu bar, launcher, 39 widgets and more, running on top of your normal Windows. Everything can be customized to your own needs.
 
 **Windows 11 only.** Windows 10 is not supported.
 

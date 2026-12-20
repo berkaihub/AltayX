@@ -1,6 +1,6 @@
 # AltayX
 
-Windows 11 için koyu cam görünümlü bir masaüstü: Dock, menü çubuğu, başlatıcı, pencere öğeleri ve daha fazlası, normal Windows'unuzun üzerinde.
+**Windows 11 masaüstünüz için bir yükseltme.** AltayX yeni bir tasarım, daha fazla işlev ve daha yüksek üretkenlik sunar: Dock, menü çubuğu, başlatıcı, 39 pencere öğesi ve daha fazlası, normal Windows'unuzun üzerinde. Her şey kendi ihtiyaçlarınıza göre özelleştirilebilir.
 
 **Yalnızca Windows 11.** Windows 10 desteklenmez.
 

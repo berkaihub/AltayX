@@ -1,6 +1,6 @@
 # AltayX
 
-Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets und mehr, auf deinem normalen Windows.
+**Das Upgrade für deinen Windows-11-Desktop.** AltayX bringt ein neues Design, mehr Funktionen und mehr Produktivität: Dock, Menüleiste, Launcher, 39 Widgets und mehr, auf deinem normalen Windows. Alles lässt sich an deine eigenen Bedürfnisse anpassen.
 
 **Nur Windows 11.** Windows 10 wird nicht unterstützt.
 
