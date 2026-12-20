@@ -89,6 +89,20 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 
 Everything runs on your PC. Some optional widgets (weather, news, stocks, crypto, exchange rates, football, electricity price) load data from public services on the internet. They are off until you enable them. Optional buttons for AI tools need those tools installed by you.
 
+### In motion
+
+![Dock magnification](screenshots/dock.gif)
+
+The dock enlarges the icon under your mouse and shows its name.
+
+![Notch with media controls](screenshots/notch-open.png)
+
+The notch at the top of the screen shows what is playing. It unfolds with playback controls, volume and an audio visualizer.
+
+![Normal and OLED mode side by side](screenshots/oled-split.png)
+
+**OLED mode** turns near black into pure black and makes colors a little stronger. You find it in the settings under "Color profile". A screenshot cannot capture this screen filter, so the right half shows the same picture with the real color matrix of the profile applied.
+
 ### Media controls
 
 AltayX sends the same commands as the media keys. If your browser no longer reports any playback, pressing play brings the YouTube window to the front, presses the play key there and minimizes it again. The YouTube tab must be the visible tab.

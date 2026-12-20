@@ -89,6 +89,20 @@ Aralarından seçebileceğiniz **39 pencere öğesi**, örneğin takvim, saat, s
 
 Her şey bilgisayarınızda çalışır. Bazı isteğe bağlı pencere öğeleri (hava durumu, haberler, hisse, kripto, döviz kuru, futbol, elektrik fiyatı) internetteki herkese açık hizmetlerden veri alır. Siz açana kadar kapalıdırlar. İsteğe bağlı yapay zeka düğmeleri, sizin kurduğunuz ilgili programları gerektirir.
 
+### Hareket halinde
+
+![Dock büyütme efekti](screenshots/dock.gif)
+
+Dock, farenin altındaki simgeyi büyütür ve adını gösterir.
+
+![Medya denetimli çentik](screenshots/notch-open.png)
+
+Ekranın üstündeki çentik, o anda çalanı gösterir. Oynatma tuşları, ses düzeyi ve bir ses görselleştiricisiyle açılır.
+
+![Normal ve OLED modu yan yana](screenshots/oled-split.png)
+
+**OLED modu**, siyaha yakın renkleri saf siyah yapar ve renkleri biraz daha canlı gösterir. Ayarlarda "Renk profili" altında bulursunuz. Ekran görüntüsü bu ekran filtresini yakalayamaz; bu yüzden sağ yarı, aynı görüntüyü profilin gerçek renk matrisiyle gösterir.
+
 ### Medya denetimi
 
 AltayX, medya tuşlarıyla aynı komutları gönderir. Tarayıcı artık hiçbir oynatma bildirmiyorsa oynat düğmesi YouTube penceresini öne getirir, orada oynatma tuşuna basar ve pencereyi yeniden küçültür. YouTube sekmesi görünen sekme olmalıdır.

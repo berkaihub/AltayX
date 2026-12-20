@@ -87,6 +87,20 @@ Windows **Einstellungen → Apps → Installierte Apps → AltayX → Deinstalli
 
 Alles läuft auf deinem PC. Einige freiwillige Widgets (Wetter, Nachrichten, Aktien, Krypto, Wechselkurse, Fußball, Strompreis) holen Daten von öffentlichen Diensten im Internet. Sie sind aus, bis du sie einschaltest. Die optionalen KI-Knöpfe brauchen die jeweiligen Programme, die du selbst installierst.
 
+### In Bewegung
+
+![Dock-Vergrößerung](screenshots/dock.gif)
+
+Das Dock vergrößert das Symbol unter deiner Maus und zeigt seinen Namen.
+
+![Notch mit Mediensteuerung](screenshots/notch-open.png)
+
+Die Notch oben am Bildschirm zeigt, was gerade läuft. Sie klappt auf mit Wiedergabetasten, Lautstärke und einem Audio-Visualizer.
+
+![Normal und OLED-Modus nebeneinander](screenshots/oled-split.png)
+
+Der **OLED-Modus** macht fast Schwarzes zu reinem Schwarz und die Farben etwas kräftiger. Du findest ihn in den Einstellungen unter „Farbprofil". Ein Bildschirmfoto kann diesen Bildschirmfilter nicht aufnehmen, darum zeigt die rechte Hälfte dasselbe Bild mit der echten Farbmatrix des Profils.
+
 ### Mediensteuerung
 
 AltayX sendet dieselben Befehle wie die Medientasten. Meldet der Browser keine Wiedergabe mehr, holt Play das YouTube-Fenster nach vorn, drückt dort die Abspieltaste und minimiert es wieder. Der YouTube-Tab muss der sichtbare Tab sein.
