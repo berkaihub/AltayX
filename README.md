@@ -99,9 +99,7 @@ The dock enlarges the icon under your mouse and shows its name.
 
 The notch at the top of the screen shows what is playing. It unfolds with playback controls, volume and an audio visualizer.
 
-![Normal and OLED mode side by side](screenshots/oled-split.png)
-
-**OLED mode** turns near black into pure black and makes colors a little stronger. You find it in the settings under "Color profile". A screenshot cannot capture this screen filter, so the right half shows the same picture with the real color matrix of the profile applied.
+**OLED mode** turns near black into pure black and makes colors a little stronger. You find it in the settings under "Color profile".
 
 ### Media controls
 

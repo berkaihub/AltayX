@@ -99,9 +99,7 @@ Dock, farenin altındaki simgeyi büyütür ve adını gösterir.
 
 Ekranın üstündeki çentik, o anda çalanı gösterir. Oynatma tuşları, ses düzeyi ve bir ses görselleştiricisiyle açılır.
 
-![Normal ve OLED modu yan yana](screenshots/oled-split.png)
-
-**OLED modu**, siyaha yakın renkleri saf siyah yapar ve renkleri biraz daha canlı gösterir. Ayarlarda "Renk profili" altında bulursunuz. Ekran görüntüsü bu ekran filtresini yakalayamaz; bu yüzden sağ yarı, aynı görüntüyü profilin gerçek renk matrisiyle gösterir.
+**OLED modu**, siyaha yakın renkleri saf siyah yapar ve renkleri biraz daha canlı gösterir. Ayarlarda "Renk profili" altında bulursunuz.
 
 ### Medya denetimi
 

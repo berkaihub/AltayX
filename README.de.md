@@ -97,9 +97,7 @@ Das Dock vergrößert das Symbol unter deiner Maus und zeigt seinen Namen.
 
 Die Notch oben am Bildschirm zeigt, was gerade läuft. Sie klappt auf mit Wiedergabetasten, Lautstärke und einem Audio-Visualizer.
 
-![Normal und OLED-Modus nebeneinander](screenshots/oled-split.png)
-
-Der **OLED-Modus** macht fast Schwarzes zu reinem Schwarz und die Farben etwas kräftiger. Du findest ihn in den Einstellungen unter „Farbprofil". Ein Bildschirmfoto kann diesen Bildschirmfilter nicht aufnehmen, darum zeigt die rechte Hälfte dasselbe Bild mit der echten Farbmatrix des Profils.
+Der **OLED-Modus** macht fast Schwarzes zu reinem Schwarz und die Farben etwas kräftiger. Du findest ihn in den Einstellungen unter „Farbprofil".
 
 ### Mediensteuerung
 
