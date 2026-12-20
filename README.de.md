@@ -97,8 +97,6 @@ Das Dock vergrößert das Symbol unter deiner Maus und zeigt seinen Namen.
 
 Die Notch oben am Bildschirm zeigt, was gerade läuft. Sie klappt auf mit Wiedergabetasten, Lautstärke und einem Audio-Visualizer.
 
-Der **OLED-Modus** macht fast Schwarzes zu reinem Schwarz und die Farben etwas kräftiger. Du findest ihn in den Einstellungen unter „Farbprofil".
-
 ### Mediensteuerung
 
 AltayX sendet dieselben Befehle wie die Medientasten. Meldet der Browser keine Wiedergabe mehr, holt Play das YouTube-Fenster nach vorn, drückt dort die Abspieltaste und minimiert es wieder. Der YouTube-Tab muss der sichtbare Tab sein.

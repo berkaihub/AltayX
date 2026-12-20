@@ -99,8 +99,6 @@ Dock, farenin altındaki simgeyi büyütür ve adını gösterir.
 
 Ekranın üstündeki çentik, o anda çalanı gösterir. Oynatma tuşları, ses düzeyi ve bir ses görselleştiricisiyle açılır.
 
-**OLED modu**, siyaha yakın renkleri saf siyah yapar ve renkleri biraz daha canlı gösterir. Ayarlarda "Renk profili" altında bulursunuz.
-
 ### Medya denetimi
 
 AltayX, medya tuşlarıyla aynı komutları gönderir. Tarayıcı artık hiçbir oynatma bildirmiyorsa oynat düğmesi YouTube penceresini öne getirir, orada oynatma tuşuna basar ve pencereyi yeniden küçültür. YouTube sekmesi görünen sekme olmalıdır.

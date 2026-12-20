@@ -99,8 +99,6 @@ The dock enlarges the icon under your mouse and shows its name.
 
 The notch at the top of the screen shows what is playing. It unfolds with playback controls, volume and an audio visualizer.
 
-**OLED mode** turns near black into pure black and makes colors a little stronger. You find it in the settings under "Color profile".
-
 ### Media controls
 
 AltayX sends the same commands as the media keys. If your browser no longer reports any playback, pressing play brings the YouTube window to the front, presses the play key there and minimizes it again. The YouTube tab must be the visible tab.
