@@ -1,0 +1,121 @@
+# AltayX
+
+A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets and more, running on top of your normal Windows.
+
+**Free forever. No ads. No account. No telemetry.**
+
+[**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/releases/latest) · [Deutsche Anleitung](README.de.md)
+
+![AltayX desktop](screenshots/hero.png)
+
+> [!WARNING]
+> **Use at your own risk.** AltayX is an early version, tested on a single PC. It changes how your desktop looks and behaves (for example it can hide the taskbar). You are responsible for your system and your data. Make a backup before you try it. There is no warranty and no guaranteed support. Please read [Emergency exits](#emergency-exits) before you install.
+
+## Requirements
+
+- Windows 11, 64 bit
+- No administrator rights needed
+- Tested on Windows 11 Pro, one 5120 × 1440 screen at 100 % scaling. **Not tested:** 150 % scaling, a second monitor, restarting Explorer, autostart at sign in.
+
+## Install
+
+1. Download `AltayX-Setup.exe` from [Releases](https://github.com/berkaihub/AltayX/releases/latest).
+2. Double click it.
+3. Windows may show "Windows protected your PC" because the file is **not code signed**. Click **More info**, then **Run anyway**, only if you downloaded it from this page.
+4. Pick the language (English, Deutsch, Türkçe or same as Windows) and click **Install**.
+5. Start AltayX from the Start menu.
+
+![Setup window](screenshots/setup.png)
+
+AltayX is installed for your user account only, in `%LOCALAPPDATA%\Programs\AltayX`. Autostart stays off until you turn it on in the settings. The installer does not replace the Windows shell. Before installing, it saves the previous taskbar, autostart and input settings to `%LOCALAPPDATA%\AltayX-Sicherung`.
+
+## Emergency exits
+
+Try these from top to bottom.
+
+| Situation | What to do |
+|---|---|
+| Quit AltayX normally | Open the menu at the left end of the menu bar, choose **Quit AltayX** |
+| The dock is in the way | `Ctrl` + `Alt` + `Shift` + `D` hides or shows the dock |
+| AltayX does not react | `Ctrl` + `Shift` + `Esc` opens Task Manager, select **AltayX**, choose **End task** |
+| Taskbar, sound levels or minimize animation are still changed | Press `Win` + `R` and run the **restore** command below |
+| AltayX starts but is broken | Quit it, then run the **reset** command below |
+| Nothing helps | `Ctrl` + `Alt` + `Del`, **Sign out**. Then uninstall |
+
+Restore (puts Windows back and exits, without opening AltayX):
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --restore
+```
+
+Reset (deletes the AltayX settings and its autostart entry, then starts fresh):
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --reset
+```
+
+Quit from a script or the Run dialog:
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --quit
+```
+
+## Uninstall
+
+Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. AltayX is quit, Windows settings are restored and the program folder and shortcut are removed. Your AltayX settings stay in `%LOCALAPPDATA%\AltayX`; delete that folder if you want nothing left.
+
+## Features
+
+- **Dock** with magnification, several styles, auto hide, running apps, files, downloads and recycle bin
+- **Menu bar** with sound, network, battery, notifications, calendar and search
+- **Launcher** for your installed apps with search and categories
+- **Search** with a built in calculator
+- **Desktop** with wallpapers, color schemes, dark and light mode
+- **Widgets:** calendar, clock, system load, media controls, notes, tasks, focus timer, storage, clipboard and many more
+- **Calendar** with your own events and reminders (stored locally, no sync with Outlook or your phone; reminders only while AltayX runs)
+- **Notification center** that shows Windows notifications
+- **Window overview** and window snapping
+- **File window** with preview and batch rename
+- **Text from screen** (OCR) from a selected area
+- **Languages:** English, German, Turkish
+
+Everything runs on your PC. Some optional widgets (weather, news, stocks, crypto, exchange rates, football, electricity price) load data from public services on the internet. They are off until you enable them. Optional buttons for AI tools need those tools installed by you.
+
+### Media controls
+
+AltayX sends the same commands as the media keys. If your browser no longer reports any playback, pressing play brings the YouTube window to the front, presses the play key there and minimizes it again. The YouTube tab must be the visible tab.
+
+## Keyboard shortcuts
+
+| Keys | Action |
+|---|---|
+| `Win` | Launcher (can be turned off) |
+| `Alt` + `Space` | Search |
+| `Ctrl` + `Alt` + `D` | Use the dock with the keyboard |
+| `Ctrl` + `Alt` + `Shift` + `D` | Show or hide the dock |
+| `Ctrl` + `Alt` + `↑` | Window overview |
+| `Ctrl` + `Alt` + `←` / `→` | Window to left / right half |
+| `Ctrl` + `Alt` + `↓` / `Enter` | Center / fill |
+| `Ctrl` + `Alt` + `U` `I` `J` `K` | Window to a quarter |
+| `Ctrl` + `Alt` + `Shift` + `3` / `4` / `5` | Screenshot of everything / an area / a window |
+| `Ctrl` + `Alt` + `Shift` + `F` | Focus mode |
+
+A shortcut does nothing if another program already uses it.
+
+## Screenshots
+
+| Calendar | Appearance |
+|---|---|
+| ![Calendar](screenshots/calendar.png) | ![Appearance settings](screenshots/settings-appearance.png) |
+
+| Widgets | Dock settings |
+|---|---|
+| ![Widget settings](screenshots/settings-widgets.png) | ![Dock settings](screenshots/settings-dock.png) |
+
+![Dock](screenshots/dock-closeup.png)
+
+## Price and terms
+
+AltayX costs nothing and will stay free. There are no ads, no paid tier and no in app purchases. See [LICENSE.txt](LICENSE.txt) and [third party notices](THIRD-PARTY.md).
+
+AltayX is an independent project. It is not affiliated with Microsoft, Apple or any other company. Product names and icons of other apps in the screenshots belong to their owners.

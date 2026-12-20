@@ -1,0 +1,18 @@
+AltayX Freeware Terms
+Copyright (c) 2026 berkaihub. All rights reserved.
+
+1. Price. AltayX is free of charge for private and commercial use. It contains no advertising.
+
+2. Sharing. You may pass on the unchanged setup file free of charge. You may not sell it, and you may
+   not present it or a modified version as your own work.
+
+3. No warranty. AltayX is provided "as is", without warranty of any kind, express or implied.
+
+4. Own risk. You use AltayX at your own risk. You are responsible for your system, your data and
+   your backups.
+
+5. Liability. To the extent permitted by applicable law, the author is not liable for any damage or
+   loss arising from the use of, or the inability to use, AltayX. Rights and liability that cannot
+   be excluded by law remain unaffected.
+
+Parts from third parties are covered by their own licenses, see THIRD-PARTY.md.
