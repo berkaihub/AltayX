@@ -2,6 +2,8 @@
 
 Windows 11 için koyu cam görünümlü bir masaüstü: Dock, menü çubuğu, başlatıcı, pencere öğeleri ve daha fazlası, normal Windows'unuzun üzerinde.
 
+**Yalnızca Windows 11.** Windows 10 desteklenmez.
+
 **Sonsuza kadar ücretsiz. Reklam yok. Hesap yok. Telemetri yok.**
 
 [**AltayX-Setup.exe'yi indir**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [English](README.md) · [Deutsch](README.de.md)
@@ -13,7 +15,7 @@ Windows 11 için koyu cam görünümlü bir masaüstü: Dock, menü çubuğu, ba
 
 ## Gereksinimler
 
-- Windows 11, 64 bit
+- **Yalnızca Windows 11**, 64 bit. Windows 10 desteklenmez.
 - Yönetici hakkı gerekmez
 
 ## Kurulum

@@ -2,6 +2,8 @@
 
 A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets and more, running on top of your normal Windows.
 
+**Windows 11 only.** Windows 10 is not supported.
+
 **Free forever. No ads. No account. No telemetry.**
 
 [**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
@@ -13,7 +15,7 @@ A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets a
 
 ## Requirements
 
-- Windows 11, 64 bit
+- **Windows 11 only**, 64 bit. Windows 10 is not supported.
 - No administrator rights needed
 
 ## Install

@@ -2,6 +2,8 @@
 
 Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets und mehr, auf deinem normalen Windows.
 
+**Nur Windows 11.** Windows 10 wird nicht unterstützt.
+
 **Für immer kostenlos. Keine Werbung. Kein Konto. Keine Telemetrie.**
 
 [**AltayX-Setup.exe herunterladen**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [English](README.md) · [Türkçe](README.tr.md)
@@ -13,7 +15,7 @@ Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets u
 
 ## Voraussetzungen
 
-- Windows 11, 64 Bit
+- **Nur Windows 11**, 64 Bit. Windows 10 wird nicht unterstützt.
 - Keine Administratorrechte nötig
 
 ## Installation
