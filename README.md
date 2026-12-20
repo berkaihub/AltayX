@@ -95,7 +95,7 @@ Everything runs on your PC. Some optional widgets (weather, news, stocks, crypto
 
 The dock enlarges the icon under your mouse and shows its name.
 
-![Notch with media controls](screenshots/notch-open.png)
+![Notch with media controls](screenshots/notch.png)
 
 The notch at the top of the screen shows what is playing. It unfolds with playback controls, volume and an audio visualizer.
 

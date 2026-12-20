@@ -95,7 +95,7 @@ Her şey bilgisayarınızda çalışır. Bazı isteğe bağlı pencere öğeleri
 
 Dock, farenin altındaki simgeyi büyütür ve adını gösterir.
 
-![Medya denetimli çentik](screenshots/notch-open.png)
+![Medya denetimli çentik](screenshots/notch.png)
 
 Ekranın üstündeki çentik, o anda çalanı gösterir. Oynatma tuşları, ses düzeyi ve bir ses görselleştiricisiyle açılır.
 

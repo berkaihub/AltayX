@@ -93,7 +93,7 @@ Alles läuft auf deinem PC. Einige freiwillige Widgets (Wetter, Nachrichten, Akt
 
 Das Dock vergrößert das Symbol unter deiner Maus und zeigt seinen Namen.
 
-![Notch mit Mediensteuerung](screenshots/notch-open.png)
+![Notch mit Mediensteuerung](screenshots/notch.png)
 
 Die Notch oben am Bildschirm zeigt, was gerade läuft. Sie klappt auf mit Wiedergabetasten, Lautstärke und einem Audio-Visualizer.
 
