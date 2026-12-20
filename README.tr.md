@@ -1,0 +1,120 @@
+# AltayX
+
+Windows 11 için koyu cam görünümlü bir masaüstü: Dock, menü çubuğu, başlatıcı, pencere öğeleri ve daha fazlası, normal Windows'unuzun üzerinde.
+
+**Sonsuza kadar ücretsiz. Reklam yok. Hesap yok. Telemetri yok.**
+
+[**AltayX-Setup.exe'yi indir**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [English](README.md) · [Deutsch](README.de.md)
+
+![AltayX masaüstü](screenshots/hero.png)
+
+> [!WARNING]
+> **Kullanım sorumluluğu size aittir.** AltayX erken bir sürümdür. Masaüstünüzün görünümünü ve davranışını değiştirir (örneğin görev çubuğunu gizleyebilir). Sisteminizden ve verilerinizden siz sorumlusunuz. Denemeden önce yedek alın. Hiçbir garanti ve destek taahhüdü yoktur. Kurmadan önce lütfen [Acil çıkışlar](#acil-çıkışlar) bölümünü okuyun.
+
+## Gereksinimler
+
+- Windows 11, 64 bit
+- Yönetici hakkı gerekmez
+
+## Kurulum
+
+1. `AltayX-Setup.exe` dosyasını [bu bağlantıdan](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) indirin.
+2. Çift tıklayın.
+3. Dosya **imzalı olmadığı** için Windows "Windows kişisel bilgisayarınızı korudu" uyarısını gösterebilir. Yalnızca dosyayı bu sayfadan indirdiyseniz **Ek bilgi**, ardından **Yine de çalıştır** seçeneğine tıklayın.
+4. Dili seçin (English, Deutsch, Türkçe veya Windows ile aynı) ve **Install** düğmesine tıklayın.
+5. AltayX'i Başlat menüsünden açın.
+
+![Kurulum penceresi](screenshots/setup.png)
+
+AltayX yalnızca kullanıcı hesabınıza, `%LOCALAPPDATA%\Programs\AltayX` klasörüne kurulur. Ayarlardan açmadığınız sürece otomatik başlatma kapalı kalır. Kurulum, Windows kabuğunu değiştirmez. Kurulumdan önce görev çubuğu, otomatik başlatma ve giriş ayarlarınız `%LOCALAPPDATA%\AltayX-Sicherung` klasörüne yedeklenir.
+
+## Acil çıkışlar
+
+Yukarıdan aşağıya doğru deneyin.
+
+| Durum | Ne yapmalı |
+|---|---|
+| AltayX'i normal şekilde kapatmak | Menü çubuğunun en solundaki menüyü açın, **AltayX'ten çık** seçin |
+| Dock engel oluyor | `Ctrl` + `Alt` + `Shift` + `D` Dock'u gizler veya gösterir |
+| AltayX yanıt vermiyor | `Ctrl` + `Shift` + `Esc` ile Görev Yöneticisi'ni açın, **AltayX**'i seçip **Görevi sonlandır** deyin |
+| Görev çubuğu, ses düzeyleri veya küçültme animasyonu değişik kaldı | `Win` + `R` tuşlarına basıp aşağıdaki **geri yükleme** komutunu çalıştırın |
+| AltayX açılıyor ama bozuk | Kapatın, ardından aşağıdaki **sıfırlama** komutunu çalıştırın |
+| Hiçbiri işe yaramıyor | `Ctrl` + `Alt` + `Del`, **Oturumu kapat**. Sonra programı kaldırın |
+
+Geri yükleme (arayüzü açmadan Windows ayarlarını geri getirir ve çıkar):
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --restore
+```
+
+Sıfırlama (AltayX ayarlarını ve otomatik başlatma kaydını siler, temiz başlar):
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --reset
+```
+
+Komutla kapatma:
+
+```
+"%LOCALAPPDATA%\Programs\AltayX\AltayX.exe" --quit
+```
+
+## Kaldırma
+
+Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar → AltayX → Kaldır**. AltayX kapatılır, Windows ayarları geri yüklenir, program klasörü ve kısayol silinir. AltayX ayarlarınız `%LOCALAPPDATA%\AltayX` içinde kalır; hiçbir şey kalmasın istiyorsanız bu klasörü silin.
+
+## Özellikler
+
+- Büyütme efektli, birkaç stilli, otomatik gizlenen, açık programları, dosyaları, indirilenleri ve geri dönüşüm kutusunu gösteren **Dock**
+- Ses, ağ, pil, bildirimler, takvim ve arama içeren **menü çubuğu**
+- Arama ve kategorilerle programlarınız için **başlatıcı**
+- Hesap makinesi olan **arama**
+- Duvar kağıtları, renk şemaları, koyu ve açık mod içeren **masaüstü**
+- **Pencere öğeleri:** takvim, saat, sistem yükü, medya, notlar, görevler, odak zamanlayıcısı, depolama, pano ve daha fazlası
+- Kendi etkinlik ve hatırlatıcılarınızla **takvim** (yerel olarak saklanır; Outlook veya telefonla eşitlenmez; hatırlatıcılar yalnızca AltayX çalışırken gelir)
+- Windows bildirimleri için **bildirim merkezi**
+- **Pencere görünümü** ve pencere yerleştirme
+- Önizleme ve toplu yeniden adlandırma içeren **dosya penceresi**
+- Ekranda seçilen alandan **metin tanıma** (OCR)
+- **Diller:** Türkçe, İngilizce, Almanca
+
+Her şey bilgisayarınızda çalışır. Bazı isteğe bağlı pencere öğeleri (hava durumu, haberler, hisse, kripto, döviz kuru, futbol, elektrik fiyatı) internetteki herkese açık hizmetlerden veri alır. Siz açana kadar kapalıdırlar. İsteğe bağlı yapay zeka düğmeleri, sizin kurduğunuz ilgili programları gerektirir.
+
+### Medya denetimi
+
+AltayX, medya tuşlarıyla aynı komutları gönderir. Tarayıcı artık hiçbir oynatma bildirmiyorsa oynat düğmesi YouTube penceresini öne getirir, orada oynatma tuşuna basar ve pencereyi yeniden küçültür. YouTube sekmesi görünen sekme olmalıdır.
+
+## Klavye kısayolları
+
+| Tuşlar | İşlev |
+|---|---|
+| `Win` | Başlatıcı (kapatılabilir) |
+| `Alt` + `Boşluk` | Arama |
+| `Ctrl` + `Alt` + `D` | Dock'u klavyeyle kullanma |
+| `Ctrl` + `Alt` + `Shift` + `D` | Dock'u aç veya kapat |
+| `Ctrl` + `Alt` + `↑` | Pencere görünümü |
+| `Ctrl` + `Alt` + `←` / `→` | Pencereyi sol / sağ yarıya al |
+| `Ctrl` + `Alt` + `↓` / `Enter` | Ortala / doldur |
+| `Ctrl` + `Alt` + `U` `I` `J` `K` | Pencereyi çeyreğe al |
+| `Ctrl` + `Alt` + `Shift` + `3` / `4` / `5` | Ekran görüntüsü: tümü / alan / pencere |
+| `Ctrl` + `Alt` + `Shift` + `F` | Odak modu |
+
+Bir kısayolu başka bir program kullanıyorsa hiçbir şey olmaz.
+
+## Ekran görüntüleri
+
+| Takvim | Görünüm |
+|---|---|
+| ![Takvim](screenshots/calendar.png) | ![Görünüm ayarları](screenshots/settings-appearance.png) |
+
+| Pencere öğeleri | Dock ayarları |
+|---|---|
+| ![Pencere öğesi ayarları](screenshots/settings-widgets.png) | ![Dock ayarları](screenshots/settings-dock.png) |
+
+![Dock](screenshots/dock-closeup.png)
+
+## Fiyat ve koşullar
+
+AltayX ücretsizdir ve ücretsiz kalacaktır. Reklam, ücretli sürüm veya satın alma yoktur. Bkz. [LICENSE.txt](LICENSE.txt) ve [üçüncü taraf bildirimleri](THIRD-PARTY.md).
+
+AltayX bağımsız bir projedir; Microsoft, Apple veya başka bir şirketle bağlantısı yoktur. Ekran görüntülerindeki diğer programların adları ve simgeleri sahiplerine aittir.

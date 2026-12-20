@@ -4,7 +4,7 @@ A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets a
 
 **Free forever. No ads. No account. No telemetry.**
 
-[**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [Deutsche Anleitung](README.de.md)
+[**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
 ![AltayX desktop](screenshots/hero.png)
 
