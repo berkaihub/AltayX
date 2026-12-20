@@ -9,13 +9,12 @@ Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets u
 ![AltayX Desktop](screenshots/hero.png)
 
 > [!WARNING]
-> **Nutzung auf eigene Gefahr.** AltayX ist eine frühe Version, getestet auf nur einem PC. Es verändert Aussehen und Verhalten deines Desktops (zum Beispiel kann es die Taskleiste ausblenden). Für dein System und deine Daten bist du selbst verantwortlich. Sichere vorher deine Daten. Es gibt keine Garantie und keinen zugesicherten Support. Lies vor der Installation die [Notausgänge](#notausgänge).
+> **Nutzung auf eigene Gefahr.** AltayX ist eine frühe Version. Es verändert Aussehen und Verhalten deines Desktops (zum Beispiel kann es die Taskleiste ausblenden). Für dein System und deine Daten bist du selbst verantwortlich. Sichere vorher deine Daten. Es gibt keine Garantie und keinen zugesicherten Support. Lies vor der Installation die [Notausgänge](#notausgänge).
 
 ## Voraussetzungen
 
 - Windows 11, 64 Bit
 - Keine Administratorrechte nötig
-- Getestet unter Windows 11 Pro, ein Bildschirm mit 5120 × 1440 bei 100 %. **Nicht getestet:** 150 % Skalierung, zweiter Monitor, Explorer-Neustart, Autostart bei der Anmeldung.
 
 ## Installation
 

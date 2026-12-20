@@ -9,13 +9,12 @@ A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets a
 ![AltayX desktop](screenshots/hero.png)
 
 > [!WARNING]
-> **Use at your own risk.** AltayX is an early version, tested on a single PC. It changes how your desktop looks and behaves (for example it can hide the taskbar). You are responsible for your system and your data. Make a backup before you try it. There is no warranty and no guaranteed support. Please read [Emergency exits](#emergency-exits) before you install.
+> **Use at your own risk.** AltayX is an early version. It changes how your desktop looks and behaves (for example it can hide the taskbar). You are responsible for your system and your data. Make a backup before you try it. There is no warranty and no guaranteed support. Please read [Emergency exits](#emergency-exits) before you install.
 
 ## Requirements
 
 - Windows 11, 64 bit
 - No administrator rights needed
-- Tested on Windows 11 Pro, one 5120 × 1440 screen at 100 % scaling. **Not tested:** 150 % scaling, a second monitor, restarting Explorer, autostart at sign in.
 
 ## Install
 
