@@ -4,7 +4,7 @@ Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets u
 
 **Für immer kostenlos. Keine Werbung. Kein Konto. Keine Telemetrie.**
 
-[**AltayX-Setup.exe herunterladen**](https://github.com/berkaihub/AltayX/releases/latest) · [English](README.md)
+[**AltayX-Setup.exe herunterladen**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [English](README.md)
 
 ![AltayX Desktop](screenshots/hero.png)
 
@@ -19,7 +19,7 @@ Ein dunkler Glas-Desktop für Windows 11: Dock, Menüleiste, Launcher, Widgets u
 
 ## Installation
 
-1. `AltayX-Setup.exe` unter [Releases](https://github.com/berkaihub/AltayX/releases/latest) herunterladen.
+1. `AltayX-Setup.exe` über [diesen Link](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) herunterladen.
 2. Doppelklicken.
 3. Windows meldet eventuell „Der Computer wurde durch Windows geschützt“, weil die Datei **nicht signiert** ist. **Weitere Informationen**, dann **Trotzdem ausführen**, nur wenn du sie von dieser Seite hast.
 4. Sprache wählen (English, Deutsch, Türkçe oder wie Windows), **Install** klicken.

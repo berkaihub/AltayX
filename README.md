@@ -4,7 +4,7 @@ A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets a
 
 **Free forever. No ads. No account. No telemetry.**
 
-[**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/releases/latest) · [Deutsche Anleitung](README.de.md)
+[**Download AltayX-Setup.exe**](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe) · [Deutsche Anleitung](README.de.md)
 
 ![AltayX desktop](screenshots/hero.png)
 
@@ -19,7 +19,7 @@ A dark glass desktop for Windows 11: dock, menu bar, launcher, desktop widgets a
 
 ## Install
 
-1. Download `AltayX-Setup.exe` from [Releases](https://github.com/berkaihub/AltayX/releases/latest).
+1. Download `AltayX-Setup.exe` with [this link](https://github.com/berkaihub/AltayX/raw/main/AltayX-Setup.exe).
 2. Double click it.
 3. Windows may show "Windows protected your PC" because the file is **not code signed**. Click **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. Pick the language (English, Deutsch, Türkçe or same as Windows) and click **Install**.
@@ -119,3 +119,9 @@ A shortcut does nothing if another program already uses it.
 AltayX costs nothing and will stay free. There are no ads, no paid tier and no in app purchases. See [LICENSE.txt](LICENSE.txt) and [third party notices](THIRD-PARTY.md).
 
 AltayX is an independent project. It is not affiliated with Microsoft, Apple or any other company. Product names and icons of other apps in the screenshots belong to their owners.
+
+SHA256 of AltayX-Setup.exe:
+
+```
+23d8edad7d00cc3dafa57a05c307d58119032d29c354043178bbc48d99466e1c
+```
