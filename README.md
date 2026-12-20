@@ -67,18 +67,25 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 
 ## Features
 
+**39 widgets** to choose from, for example calendar, clock, system load, focus timer, notepad, tasks, storage, network speed, world clock, calculator, color picker, habits, break reminders and a sound visualizer. You switch on only the ones you want, and you can place them freely on your desktop.
+
+![Selection of AltayX widgets](screenshots/promo.png)
+
 - **Dock** with magnification, several styles, auto hide, running apps, files, downloads and recycle bin
+- **Notch** at the top of the screen with media controls and an audio visualizer
 - **Menu bar** with sound, network, battery, notifications, calendar and search
 - **Launcher** for your installed apps with search and categories
 - **Search** with a built in calculator
-- **Desktop** with wallpapers, color schemes, dark and light mode
-- **Widgets:** calendar, clock, system load, media controls, notes, tasks, focus timer, storage, clipboard and many more
+- **Desktop** with wallpapers, color schemes, dark and light mode, and an **OLED mode** with deep black and clear colors
 - **Calendar** with your own events and reminders (stored locally, no sync with Outlook or your phone; reminders only while AltayX runs)
 - **Notification center** that shows Windows notifications
 - **Window overview** and window snapping
+- **Focus mode** that dims everything except your current work
 - **File window** with preview and batch rename
 - **Text from screen** (OCR) from a selected area
 - **Languages:** English, German, Turkish
+
+
 
 Everything runs on your PC. Some optional widgets (weather, news, stocks, crypto, exchange rates, football, electricity price) load data from public services on the internet. They are off until you enable them. Optional buttons for AI tools need those tools installed by you.
 

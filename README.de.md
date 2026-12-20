@@ -65,18 +65,25 @@ Windows **Einstellungen → Apps → Installierte Apps → AltayX → Deinstalli
 
 ## Funktionen
 
+**39 Widgets** zur Auswahl, zum Beispiel Kalender, Uhr, Systemlast, Fokus-Timer, Notizblock, Aufgaben, Speicher, Netzwerk-Tempo, Weltzeit, Rechner, Farbpipette, Gewohnheiten, Pausenerinnerung und ein Klang-Visualizer. Du schaltest nur ein, was du willst, und platzierst es frei auf dem Desktop.
+
+![Auswahl an AltayX-Widgets](screenshots/promo.png)
+
 - **Dock** mit Vergrößerung, mehreren Stilen, automatischem Ausblenden, laufenden Programmen, Dateien, Downloads und Papierkorb
+- **Notch** oben am Bildschirm mit Mediensteuerung und Audio-Visualizer
 - **Menüleiste** mit Ton, Netzwerk, Akku, Mitteilungen, Kalender und Suche
-- **Launcher** für deine Programme mit Suche und Kategorien
-- **Suche** mit Rechner
-- **Desktop** mit Hintergründen, Farbschemata, dunkel und hell
-- **Widgets:** Kalender, Uhr, Systemlast, Medien, Notizen, Aufgaben, Fokus-Timer, Speicher, Zwischenablage und viele mehr
+- **Launcher** für deine installierten Programme mit Suche und Kategorien
+- **Suche** mit eingebautem Rechner
+- **Desktop** mit Hintergrundbildern, Farbschemata, dunklem und hellem Modus sowie einem **OLED-Modus** mit tiefem Schwarz und klaren Farben
 - **Kalender** mit eigenen Terminen und Erinnerungen (lokal gespeichert, kein Abgleich mit Outlook oder Handy; Erinnerungen nur, solange AltayX läuft)
-- **Mitteilungszentrale** für die Windows-Mitteilungen
-- **Fensterübersicht** und Fenster anordnen
-- **Dateifenster** mit Vorschau und Stapel-Umbenennen
-- **Text aus Bildschirmbereich** (OCR)
-- **Sprachen:** Deutsch, Englisch, Türkisch
+- **Mitteilungszentrale**, die Windows-Mitteilungen zeigt
+- **Fensterübersicht** und Fensteranordnung
+- **Fokusmodus**, der alles außer deiner aktuellen Arbeit abdunkelt
+- **Dateifenster** mit Vorschau und Umbenennen mehrerer Dateien
+- **Text vom Bildschirm** (OCR) aus einem gewählten Bereich
+- **Sprachen:** Englisch, Deutsch, Türkisch
+
+
 
 Alles läuft auf deinem PC. Einige freiwillige Widgets (Wetter, Nachrichten, Aktien, Krypto, Wechselkurse, Fußball, Strompreis) holen Daten von öffentlichen Diensten im Internet. Sie sind aus, bis du sie einschaltest. Die optionalen KI-Knöpfe brauchen die jeweiligen Programme, die du selbst installierst.
 

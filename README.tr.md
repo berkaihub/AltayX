@@ -67,18 +67,25 @@ Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar → AltayX → Kaldır
 
 ## Özellikler
 
+Aralarından seçebileceğiniz **39 pencere öğesi**, örneğin takvim, saat, sistem yükü, odak zamanlayıcısı, not defteri, görevler, depolama, ağ hızı, dünya saati, hesap makinesi, renk seçici, alışkanlıklar, mola hatırlatıcısı ve bir ses görselleştirici. Yalnızca istediklerinizi açarsınız ve masaüstünde serbestçe yerleştirirsiniz.
+
+![AltayX pencere öğelerinden bir seçki](screenshots/promo.png)
+
 - Büyütme efektli, birkaç stilli, otomatik gizlenen, açık programları, dosyaları, indirilenleri ve geri dönüşüm kutusunu gösteren **Dock**
+- Ekranın üstünde medya denetimi ve ses görselleştiricisi olan **çentik**
 - Ses, ağ, pil, bildirimler, takvim ve arama içeren **menü çubuğu**
 - Arama ve kategorilerle programlarınız için **başlatıcı**
 - Hesap makinesi olan **arama**
-- Duvar kağıtları, renk şemaları, koyu ve açık mod içeren **masaüstü**
-- **Pencere öğeleri:** takvim, saat, sistem yükü, medya, notlar, görevler, odak zamanlayıcısı, depolama, pano ve daha fazlası
+- Duvar kağıtları, renk şemaları, koyu ve açık mod ile derin siyah ve net renkler sunan bir **OLED modu** içeren **masaüstü**
 - Kendi etkinlik ve hatırlatıcılarınızla **takvim** (yerel olarak saklanır; Outlook veya telefonla eşitlenmez; hatırlatıcılar yalnızca AltayX çalışırken gelir)
 - Windows bildirimleri için **bildirim merkezi**
 - **Pencere görünümü** ve pencere yerleştirme
+- Üzerinde çalıştığınız işin dışındaki her şeyi karartan **odak modu**
 - Önizleme ve toplu yeniden adlandırma içeren **dosya penceresi**
 - Ekranda seçilen alandan **metin tanıma** (OCR)
 - **Diller:** Türkçe, İngilizce, Almanca
+
+
 
 Her şey bilgisayarınızda çalışır. Bazı isteğe bağlı pencere öğeleri (hava durumu, haberler, hisse, kripto, döviz kuru, futbol, elektrik fiyatı) internetteki herkese açık hizmetlerden veri alır. Siz açana kadar kapalıdırlar. İsteğe bağlı yapay zeka düğmeleri, sizin kurduğunuz ilgili programları gerektirir.
 
