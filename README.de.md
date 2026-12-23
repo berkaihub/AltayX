@@ -123,3 +123,9 @@ Belegt ein anderes Programm ein Kürzel, passiert nichts.
 AltayX kostet nichts und bleibt kostenlos. Keine Werbung, keine Bezahlversion, keine Käufe. Siehe [LICENSE.txt](LICENSE.txt) und [Hinweise zu Drittanbietern](THIRD-PARTY.md).
 
 AltayX ist ein unabhängiges Projekt ohne Verbindung zu Microsoft, Apple oder anderen Firmen. Namen und Symbole anderer Programme in den Bildern gehören ihren Inhabern.
+
+SHA256 von AltayX-Setup.exe:
+
+```
+6beee9c9d32ee75745d28624f1da118637f2bb22572f8700c17cd4b4067be7a1
+```

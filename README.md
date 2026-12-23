@@ -74,14 +74,14 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 - **Dock** with magnification, several styles, auto hide, running apps, files, downloads and recycle bin
 - **Notch** at the top of the screen with media controls and an audio visualizer
 - **Menu bar** with sound, network, battery, notifications, calendar and search
-- **Launcher** for your installed apps with search and categories
+- **Launcher** for your installed apps with search, favorites, your own groups, and a Windows tab with a button to the Windows app settings for uninstalling
 - **Search** with a built in calculator
 - **Desktop** with wallpapers, color schemes, dark and light mode, and an **OLED mode** with deep black and clear colors
 - **Calendar** with your own events and reminders (stored locally, no sync with Outlook or your phone; reminders only while AltayX runs)
-- **Notification center** that shows Windows notifications
+- **Notification center** that shows Windows notifications, grouped by app
 - **Window overview** and window snapping
 - **Focus mode** that dims everything except your current work
-- **File window** with preview and batch rename
+- **File window** in the style of the Windows file manager: command bar, sort, group, view, filter and columns, search in subfolders, recent files, properties with folder sizes, copy and move with progress and cancel, preview and batch rename
 - **Text from screen** (OCR) from a selected area
 - **Languages:** English, German, Turkish
 
@@ -141,5 +141,5 @@ AltayX is an independent project. It is not affiliated with Microsoft, Apple or 
 SHA256 of AltayX-Setup.exe:
 
 ```
-23d8edad7d00cc3dafa57a05c307d58119032d29c354043178bbc48d99466e1c
+6beee9c9d32ee75745d28624f1da118637f2bb22572f8700c17cd4b4067be7a1
 ```

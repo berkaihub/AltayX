@@ -137,3 +137,9 @@ Bir kısayolu başka bir program kullanıyorsa hiçbir şey olmaz.
 AltayX ücretsizdir ve ücretsiz kalacaktır. Reklam, ücretli sürüm veya satın alma yoktur. Bkz. [LICENSE.txt](LICENSE.txt) ve [üçüncü taraf bildirimleri](THIRD-PARTY.md).
 
 AltayX bağımsız bir projedir; Microsoft, Apple veya başka bir şirketle bağlantısı yoktur. Ekran görüntülerindeki diğer programların adları ve simgeleri sahiplerine aittir.
+
+AltayX-Setup.exe SHA256 değeri:
+
+```
+6beee9c9d32ee75745d28624f1da118637f2bb22572f8700c17cd4b4067be7a1
+```
