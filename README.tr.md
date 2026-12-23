@@ -1,6 +1,6 @@
 # AltayX
 
-**Windows 11 masaüstünüz için bir yükseltme.** AltayX yeni bir tasarım, daha fazla işlev ve daha yüksek üretkenlik sunar: Dock, menü çubuğu, başlatıcı, 39 pencere öğesi ve daha fazlası, normal Windows'unuzun üzerinde. Her şey kendi ihtiyaçlarınıza göre özelleştirilebilir.
+**Windows 11 masaüstünüz için bir yükseltme.** AltayX yeni bir tasarım, daha fazla işlev ve daha yüksek üretkenlik sunar: Dock, menü çubuğu, başlatıcı, 40 pencere öğesi ve daha fazlası, normal Windows'unuzun üzerinde. Her şey kendi ihtiyaçlarınıza göre özelleştirilebilir.
 
 **Yalnızca Windows 11.** Windows 10 desteklenmez.
 
@@ -67,7 +67,7 @@ Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar → AltayX → Kaldır
 
 ## Özellikler
 
-Aralarından seçebileceğiniz **39 pencere öğesi**, örneğin takvim, saat, sistem yükü, odak zamanlayıcısı, not defteri, görevler, depolama, ağ hızı, dünya saati, hesap makinesi, renk seçici, alışkanlıklar, mola hatırlatıcısı ve bir ses görselleştirici. Yalnızca istediklerinizi açarsınız ve masaüstünde serbestçe yerleştirirsiniz.
+Aralarından seçebileceğiniz **40 pencere öğesi**, örneğin takvim, saat, sistem yükü, odak zamanlayıcısı, not defteri, görevler, depolama, ağ hızı, dünya saati, hesap makinesi, renk seçici, alışkanlıklar, mola hatırlatıcısı ve bir ses görselleştirici. Yalnızca istediklerinizi açarsınız ve masaüstünde serbestçe yerleştirirsiniz.
 
 ![AltayX pencere öğelerinden bir seçki](screenshots/promo.png)
 

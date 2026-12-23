@@ -1,6 +1,6 @@
 # AltayX
 
-**Upgrade your Windows 11 desktop.** AltayX brings a new design, more functions and more productivity: dock, menu bar, launcher, 39 widgets and more, running on top of your normal Windows. Everything can be customized to your own needs.
+**Upgrade your Windows 11 desktop.** AltayX brings a new design, more functions and more productivity: dock, menu bar, launcher, 40 widgets and more, running on top of your normal Windows. Everything can be customized to your own needs.
 
 **Windows 11 only.** Windows 10 is not supported.
 
@@ -67,7 +67,7 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 
 ## Features
 
-**39 widgets** to choose from, for example calendar, clock, system load, focus timer, notepad, tasks, storage, network speed, world clock, calculator, color picker, habits, break reminders and a sound visualizer. You switch on only the ones you want, and you can place them freely on your desktop.
+**40 widgets** to choose from, for example calendar, clock, system load, focus timer, notepad, tasks, storage, network speed, world clock, calculator, color picker, habits, break reminders and a sound visualizer. You switch on only the ones you want, and you can place them freely on your desktop.
 
 ![Selection of AltayX widgets](screenshots/promo.png)
 

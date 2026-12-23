@@ -1,6 +1,6 @@
 # AltayX
 
-**Das Upgrade für deinen Windows-11-Desktop.** AltayX bringt ein neues Design, mehr Funktionen und mehr Produktivität: Dock, Menüleiste, Launcher, 39 Widgets und mehr, auf deinem normalen Windows. Alles lässt sich an deine eigenen Bedürfnisse anpassen.
+**Das Upgrade für deinen Windows-11-Desktop.** AltayX bringt ein neues Design, mehr Funktionen und mehr Produktivität: Dock, Menüleiste, Launcher, 40 Widgets und mehr, auf deinem normalen Windows. Alles lässt sich an deine eigenen Bedürfnisse anpassen.
 
 **Nur Windows 11.** Windows 10 wird nicht unterstützt.
 
@@ -65,7 +65,7 @@ Windows **Einstellungen → Apps → Installierte Apps → AltayX → Deinstalli
 
 ## Funktionen
 
-**39 Widgets** zur Auswahl, zum Beispiel Kalender, Uhr, Systemlast, Fokus-Timer, Notizblock, Aufgaben, Speicher, Netzwerk-Tempo, Weltzeit, Rechner, Farbpipette, Gewohnheiten, Pausenerinnerung und ein Klang-Visualizer. Du schaltest nur ein, was du willst, und platzierst es frei auf dem Desktop.
+**40 Widgets** zur Auswahl, zum Beispiel Kalender, Uhr, Systemlast, Fokus-Timer, Notizblock, Aufgaben, Speicher, Netzwerk-Tempo, Weltzeit, Rechner, Farbpipette, Gewohnheiten, Pausenerinnerung und ein Klang-Visualizer. Du schaltest nur ein, was du willst, und platzierst es frei auf dem Desktop.
 
 ![Auswahl an AltayX-Widgets](screenshots/promo.png)
 
