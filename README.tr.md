@@ -72,7 +72,6 @@ Aralarından seçebileceğiniz **39 pencere öğesi**, örneğin takvim, saat, s
 ![AltayX pencere öğelerinden bir seçki](screenshots/promo.png)
 
 - Büyütme efektli, birkaç stilli, otomatik gizlenen, açık programları, dosyaları, indirilenleri ve geri dönüşüm kutusunu gösteren **Dock**
-- Ekranın üstünde medya denetimi ve ses görselleştiricisi olan **çentik**
 - Ses, ağ, pil, bildirimler, takvim ve arama içeren **menü çubuğu**
 - Arama ve kategorilerle programlarınız için **başlatıcı**
 - Hesap makinesi olan **arama**
@@ -89,15 +88,11 @@ Aralarından seçebileceğiniz **39 pencere öğesi**, örneğin takvim, saat, s
 
 Her şey bilgisayarınızda çalışır. Bazı isteğe bağlı pencere öğeleri (hava durumu, haberler, hisse, kripto, döviz kuru, futbol, elektrik fiyatı) internetteki herkese açık hizmetlerden veri alır. Siz açana kadar kapalıdırlar. İsteğe bağlı yapay zeka düğmeleri, sizin kurduğunuz ilgili programları gerektirir.
 
-### Hareket halinde
+### Dock
 
-![Dock büyütme efekti](screenshots/dock.gif)
+![Dock büyütme efekti](screenshots/dock-closeup.png)
 
 Dock, farenin altındaki simgeyi büyütür ve adını gösterir.
-
-![Medya denetimli çentik](screenshots/notch.png)
-
-Ekranın üstündeki çentik, o anda çalanı gösterir. Oynatma tuşları, ses düzeyi ve bir ses görselleştiricisiyle açılır.
 
 ### Medya denetimi
 
@@ -126,17 +121,19 @@ Bir kısayolu başka bir program kullanıyorsa hiçbir şey olmaz.
 |---|---|
 | ![Takvim](screenshots/calendar.png) | ![Görünüm ayarları](screenshots/settings-appearance.png) |
 
-| Pencere öğeleri | Dock ayarları |
+| Duvar kâğıtları | Dock ayarları |
 |---|---|
-| ![Pencere öğesi ayarları](screenshots/settings-widgets.png) | ![Dock ayarları](screenshots/settings-dock.png) |
+| ![Duvar kâğıdı ayarları](screenshots/settings-background.png) | ![Dock ayarları](screenshots/settings-dock.png) |
 
-![Dock](screenshots/dock-closeup.png)
+![Dosya penceresi](screenshots/files.png)
+
+Sekmeler, önizleme ve komut çubuğu olan kendi dosya pencereniz.
 
 ## Fiyat ve koşullar
 
 AltayX ücretsizdir ve ücretsiz kalacaktır. Reklam, ücretli sürüm veya satın alma yoktur. Bkz. [LICENSE.txt](LICENSE.txt) ve [üçüncü taraf bildirimleri](THIRD-PARTY.md).
 
-AltayX bağımsız bir projedir; Microsoft, Apple veya başka bir şirketle bağlantısı yoktur. Ekran görüntülerindeki diğer programların adları ve simgeleri sahiplerine aittir.
+AltayX bağımsız bir projedir; Microsoft veya başka bir şirketle bağlantısı yoktur. Adı geçen ürün adları sahiplerine aittir.
 
 AltayX-Setup.exe SHA256 değeri:
 

@@ -70,7 +70,6 @@ Windows **Einstellungen → Apps → Installierte Apps → AltayX → Deinstalli
 ![Auswahl an AltayX-Widgets](screenshots/promo.png)
 
 - **Dock** mit Vergrößerung, mehreren Stilen, automatischem Ausblenden, laufenden Programmen, Dateien, Downloads und Papierkorb
-- **Notch** oben am Bildschirm mit Mediensteuerung und Audio-Visualizer
 - **Menüleiste** mit Ton, Netzwerk, Akku, Mitteilungen, Kalender und Suche
 - **Launcher** für deine installierten Programme mit Suche und Kategorien
 - **Suche** mit eingebautem Rechner
@@ -87,15 +86,11 @@ Windows **Einstellungen → Apps → Installierte Apps → AltayX → Deinstalli
 
 Alles läuft auf deinem PC. Einige freiwillige Widgets (Wetter, Nachrichten, Aktien, Krypto, Wechselkurse, Fußball, Strompreis) holen Daten von öffentlichen Diensten im Internet. Sie sind aus, bis du sie einschaltest. Die optionalen KI-Knöpfe brauchen die jeweiligen Programme, die du selbst installierst.
 
-### In Bewegung
+### Dock
 
-![Dock-Vergrößerung](screenshots/dock.gif)
+![Dock-Vergrößerung](screenshots/dock-closeup.png)
 
 Das Dock vergrößert das Symbol unter deiner Maus und zeigt seinen Namen.
-
-![Notch mit Mediensteuerung](screenshots/notch.png)
-
-Die Notch oben am Bildschirm zeigt, was gerade läuft. Sie klappt auf mit Wiedergabetasten, Lautstärke und einem Audio-Visualizer.
 
 ### Mediensteuerung
 
@@ -118,11 +113,25 @@ AltayX sendet dieselben Befehle wie die Medientasten. Meldet der Browser keine W
 
 Belegt ein anderes Programm ein Kürzel, passiert nichts.
 
+## Bildschirmfotos
+
+| Kalender | Erscheinungsbild |
+|---|---|
+| ![Kalender](screenshots/calendar.png) | ![Erscheinungsbild](screenshots/settings-appearance.png) |
+
+| Hintergründe | Dock-Einstellungen |
+|---|---|
+| ![Hintergründe](screenshots/settings-background.png) | ![Dock-Einstellungen](screenshots/settings-dock.png) |
+
+![Dateifenster](screenshots/files.png)
+
+Ein eigenes Dateifenster mit Tabs, Vorschau und Befehlsleiste.
+
 ## Preis und Bedingungen
 
 AltayX kostet nichts und bleibt kostenlos. Keine Werbung, keine Bezahlversion, keine Käufe. Siehe [LICENSE.txt](LICENSE.txt) und [Hinweise zu Drittanbietern](THIRD-PARTY.md).
 
-AltayX ist ein unabhängiges Projekt ohne Verbindung zu Microsoft, Apple oder anderen Firmen. Namen und Symbole anderer Programme in den Bildern gehören ihren Inhabern.
+AltayX ist ein unabhängiges Projekt ohne Verbindung zu Microsoft oder anderen Firmen. Genannte Produktnamen gehören ihren Inhabern.
 
 SHA256 von AltayX-Setup.exe:
 

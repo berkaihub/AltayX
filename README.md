@@ -72,7 +72,6 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 ![Selection of AltayX widgets](screenshots/promo.png)
 
 - **Dock** with magnification, several styles, auto hide, running apps, files, downloads and recycle bin
-- **Notch** at the top of the screen with media controls and an audio visualizer
 - **Menu bar** with sound, network, battery, notifications, calendar and search
 - **Launcher** for your installed apps with search, favorites, your own groups, and a Windows tab with a button to the Windows app settings for uninstalling
 - **Search** with a built in calculator
@@ -89,15 +88,11 @@ Windows **Settings → Apps → Installed apps → AltayX → Uninstall**. Altay
 
 Everything runs on your PC. Some optional widgets (weather, news, stocks, crypto, exchange rates, football, electricity price) load data from public services on the internet. They are off until you enable them. Optional buttons for AI tools need those tools installed by you.
 
-### In motion
+### Dock
 
-![Dock magnification](screenshots/dock.gif)
+![Dock magnification](screenshots/dock-closeup.png)
 
 The dock enlarges the icon under your mouse and shows its name.
-
-![Notch with media controls](screenshots/notch.png)
-
-The notch at the top of the screen shows what is playing. It unfolds with playback controls, volume and an audio visualizer.
 
 ### Media controls
 
@@ -126,17 +121,19 @@ A shortcut does nothing if another program already uses it.
 |---|---|
 | ![Calendar](screenshots/calendar.png) | ![Appearance settings](screenshots/settings-appearance.png) |
 
-| Widgets | Dock settings |
+| Wallpapers | Dock settings |
 |---|---|
-| ![Widget settings](screenshots/settings-widgets.png) | ![Dock settings](screenshots/settings-dock.png) |
+| ![Wallpaper settings](screenshots/settings-background.png) | ![Dock settings](screenshots/settings-dock.png) |
 
-![Dock](screenshots/dock-closeup.png)
+![File window](screenshots/files.png)
+
+Your own file window with tabs, preview and a command bar.
 
 ## Price and terms
 
 AltayX costs nothing and will stay free. There are no ads, no paid tier and no in app purchases. See [LICENSE.txt](LICENSE.txt) and [third party notices](THIRD-PARTY.md).
 
-AltayX is an independent project. It is not affiliated with Microsoft, Apple or any other company. Product names and icons of other apps in the screenshots belong to their owners.
+AltayX is an independent project. It is not affiliated with Microsoft or any other company. Product names mentioned belong to their owners.
 
 SHA256 of AltayX-Setup.exe:
 
