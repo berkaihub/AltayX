@@ -29,21 +29,6 @@ Symbols from Microsoft Fluent Emoji (3D), https://github.com/microsoft/fluentui-
 
 ```
 
-## Wallpaper photos
-
-CC0 1.0 (public domain), from Wikimedia Commons:
-
-```
-Himalaya.jpg      Ali Sabbagh, "Snowy Annapurna Range - panorama"
-Lappland.jpg      Vincent Guth, "Aurora borealis over Lapland (Unsplash)"
-Nebelwald.jpg     Nathan Anderson, "Dense forest under fog (Unsplash)"
-Polarlicht.jpg    Alan Labisch, "Colorful aurora borealis (Unsplash)"
-Sanddünen.jpg     Breanna Galley, "Desert Dunes in New Mexico (Unsplash)"
-Sternenberg.jpg   Mehmet Kürşat Değer, "A mountain under the stars (Unsplash)"
-Stiller See.jpg   Andrew Spencer, "Tranquil mountain lake (Unsplash)"
-Wolkensee.jpg     Ales Krivec, "Clouds mirrored in a mountain lake (Unsplash)"
-```
-
 ## Runtime
 
 The setup includes the .NET runtime (MIT License, https://github.com/dotnet/runtime) and the Windows App SDK
