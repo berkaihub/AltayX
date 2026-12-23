@@ -138,5 +138,5 @@ AltayX bağımsız bir projedir; Microsoft veya başka bir şirketle bağlantıs
 AltayX-Setup.exe SHA256 değeri:
 
 ```
-6beee9c9d32ee75745d28624f1da118637f2bb22572f8700c17cd4b4067be7a1
+bb7667497d3b024024cf2a2c7563af4c558c3c834a15a1f6853689ac2c07ab58
 ```
